@@ -26,8 +26,13 @@ Click or tap the magnifier in a picture card’s lower-right corner to see the e
 Copy the whole prompt below into an AI assistant with web access. When it asks, tell it what you'd like to play with, such as “ocean life” or “buildings around the world.”
 
 ```text
-Make me a picture pack for Codenames Pictures. If I haven't given you a theme,
-ask me for one and wait for my answer. Choose a pack name based on the theme.
+Make me a custom pack for Codenames Pictures, a userscript for Codenames Online
+(https://github.com/LitoMore/codenames-pictures). The host uploads pack.txt
+as the game's word list. Each player imports the same pack.json into the
+userscript so their browser can match each word on the board to its image.
+
+If I haven't given you a theme, ask me for one and wait for my answer.
+Choose a pack name based on the theme.
 Use 64 cards by default. A full Classic board needs at least 25 distinct cards.
 
 Pick images that are easy to recognize on a small card. Vary the subjects,
