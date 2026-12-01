@@ -8,7 +8,7 @@ Play [Codenames Online](https://codenames.game/) with picture cards. The host up
 
 Each player needs a userscript manager such as [Tampermonkey](https://www.tampermonkey.net/). Open the installer, confirm installation, then reload any open Codenames tabs. For a local checkout, create a script in your manager, paste the contents of the `.user.js` file and save.
 
-[Install Codenames Pictures](https://raw.githubusercontent.com/LitoMore/codenames-pictures/main/codenames-pictures.user.js) · [View the script](./codenames-pictures.user.js)
+[Install the latest release](https://github.com/LitoMore/codenames-pictures/releases/latest/download/codenames-pictures.user.js) · [View the script](./codenames-pictures.user.js)
 
 ## Try a built-in example
 

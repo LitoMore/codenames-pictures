@@ -6,6 +6,8 @@
 // @license      MIT
 // @homepageURL  https://github.com/LitoMore/codenames-pictures
 // @supportURL   https://github.com/LitoMore/codenames-pictures/issues
+// @updateURL    https://github.com/LitoMore/codenames-pictures/releases/latest/download/codenames-pictures.user.js
+// @downloadURL  https://github.com/LitoMore/codenames-pictures/releases/latest/download/codenames-pictures.user.js
 // @match        https://codenames.game/*
 // @run-at       document-idle
 // @noframes

@@ -14,3 +14,7 @@ node scripts/build-presets.mjs --check
 ```
 
 To test a change in the browser, open a room and try both the preset and an imported mapping. Reimport a mapping with a changed URL for an existing card name and confirm the card updates.
+
+## Releases
+
+Push a version tag such as `1.2.3` or `v1.2.3` on the commit to release. The release workflow checks the presets, replaces the source script’s `0.0.0` placeholder with the tag’s numeric version, checks the resulting JavaScript and publishes `codenames-pictures.user.js` as a GitHub Release asset. Rerunning the workflow for the same tag replaces that asset.
